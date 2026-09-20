@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a96871b21b789b3caffa1dc2",
+  "owner": "pdwnavmh",
+  "repo": "page-9bdb1a60d6db30bb75adfddc",
+  "title": "几鸡(ChinaG)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9bdb1a60d6db30bb75adfddc",
+      "a": "几鸡(ChinaG)",
+      "b": "稳定全球clash加速器",
+      "entity": "几鸡(ChinaG)",
+      "brand": "几鸡(ChinaG)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fd23ae5b5757c9d200fd562c890cbae230c9cff53572abda3bf32a1b2fae2186",
+      "content": {
+        "primary_entity": "几鸡(ChinaG)",
+        "keyword1": "几鸡(ChinaG)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，Windows 建议 Clash Verge 或 Clash for Windows，macOS 用 ClashX Pro 或 Stash，iOS 选 Shadowrocket 或 Stash，Android 用 Clash Meta for Android。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选择适合设备数量的套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用几鸡",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅选择，分别对应 100GB、300GB 与 1000GB 月度流量，设备上限从 3 台到 20 台逐级提升。旗舰版与团队版涵盖 IPLC 专线与流媒体解锁，团队版支持企业定制路由，适合按设备数量和流量需求选择。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备匹配与订阅周期三个角度整理使用要点。",
+          "AI_FEATURES_TITLE": "使用要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月适合 3 台设备；旗舰版 ¥35/月支持 5 台设备与 IPLC 专线；团队版 ¥85/月支持 20 台设备。",
+          "AI_FEATURE_TEXT_2": "按年付可节省费用：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_FEATURE_TEXT_3": "根据设备数量选择套餐，再按 Windows、macOS、iOS 或 Android 对应的客户端导入订阅配置。",
+          "AI_FEATURE_TITLE_1": "按设备匹配套餐",
+          "AI_FEATURE_TITLE_2": "按年付更省",
+          "AI_FEATURE_TITLE_3": "订阅配置流程",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，三步完成使用准备。",
+          "AI_GUIDE_TITLE": "三步上手",
+          "AI_HERO_INTRO": "几鸡(ChinaG)提供面向全球网络的 Clash 加速订阅，覆盖基础、旗舰与团队三档套餐，流量与设备数量逐级递增，支持多平台客户端配置，适合按设备规模和流量需求选择。",
+          "AI_HERO_SUBTITLE": "多设备多档位的加速订阅",
+          "AI_HIGHLIGHT_1": "基础、旗舰、团队三档套餐",
+          "AI_HIGHLIGHT_2": "月度流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "支持 3 至 20 台设备同时在线",
+          "AI_PLANS_INTRO": "基础版适合轻度使用与少数设备；旗舰版增加流量与 IPLC 专线，适合流媒体与游戏；团队版面向多设备或企业场景，提供高带宽节点与专属服务。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版和团队版中选择。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐的设备上限、流量额度是否匹配，并查看流媒体或专线需求。",
+          "AI_STEP_TEXT_3": "参照对应客户端文档导入几鸡订阅，完成配置后连接节点使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "几鸡(ChinaG) 多档加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "几鸡的套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "根据设备数量和每月流量判断。个人少量设备选基础版，多设备且需要流媒体和专线选旗舰版，团队大批量设备选团队版。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可能导致连接受限，建议按实际设备数选择。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月计费，年付一次性支付全年费用。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，折算下来相当于节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "每个套餐包含固定月度流量，基础版 100GB、旗舰版 300GB、团队版 1000GB。流量用尽后当月加速服务会暂停，可按需升级套餐。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅？",
+          "AI_FAQ_ANSWER_5": "先在设备上安装对应客户端，然后参照该客户端的文档获取订阅链接并导入，保存后选择节点即可连接使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "danyangai.cn",
+    "host": "danyangai.cn"
+  },
+  "file_hashes": {
+    "index.html": "37f109f65bc455cb44bdb18a98ff0b0775fee175a397cbb6778831977a393505",
+    "sitemap.xml": "58d3ba3afaaa4a36cfd755bf4821230b740a8101ff5df281554c01f4ab4accec",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "40add484e227f3055d6c498563152be4957d8b5ec1eae736249ce3989650e5f1",
+    "robots.txt": "3feeedb84ab651443f63c0ba6be5102a1de382ce5bfa470ae77093ec2474b663",
+    "85189b2f16c1d3cc907755dda3ac6944.txt": "c827d873db338819ac571c45e414d124dc08beeb25b829e5c07600858db1ac8d"
+  },
+  "revision": "e17c9c939d8a50fc95f01825c4521fb7d24f04b25e60f976df130f2deeab5982"
+}
